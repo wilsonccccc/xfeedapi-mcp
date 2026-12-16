@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - name: CLI and stdio handshake
+        run: |
+          node dist/bin/xfeedapi.js --help
+          printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-03-26","capabilities":{},"clientInfo":{"name":"ci","version":"0"}}}' \
+            | node dist/bin/xfeedapi-mcp.js | grep -q '"name":"xfeedapi"'
+      - name: Tool-name parity with the hosted server
+        if: matrix.node == 20
+        run: npm run parity
+      - name: Pack dry run
+        if: matrix.node == 20
+        run: npm pack --dry-run

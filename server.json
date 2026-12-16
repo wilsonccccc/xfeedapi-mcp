@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xfeedapi/xfeedapi-mcp",
+  "title": "XFeedAPI",
+  "description": "Public X (Twitter) data MCP: profiles, timelines, search, replies, followers, trends and Lists.",
+  "version": "0.1.0",
+  "websiteUrl": "https://xfeedapi.com/docs/hosted-mcp",
+  "repository": {
+    "url": "https://github.com/xfeedapi/xfeedapi-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "xfeedapi-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "XFEEDAPI_API_KEY",
+          "description": "xf_ API key from https://xfeedapi.com/sign-up",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.xfeedapi.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer xf_... API key from https://xfeedapi.com/sign-up. X-API-Key is also accepted.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

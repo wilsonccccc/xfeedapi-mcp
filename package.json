@@ -1,0 +1,63 @@
+{
+  "name": "xfeedapi-mcp",
+  "version": "0.1.0",
+  "description": "MCP stdio server, CLI and agent skills for XFeedAPI: public X (Twitter) profiles, timelines, search, replies, followers, trends and Lists.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "twitter-api",
+    "x-api",
+    "twitter-scraper",
+    "social-listening",
+    "claude",
+    "agent-skills"
+  ],
+  "homepage": "https://xfeedapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xfeedapi/xfeedapi-mcp.git"
+  },
+  "bugs": "https://github.com/xfeedapi/xfeedapi-mcp/issues",
+  "license": "MIT",
+  "mcpName": "io.github.xfeedapi/xfeedapi-mcp",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "qizheng (https://xfeedapi.com)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "xfeedapi-mcp": "dist/bin/xfeedapi-mcp.js",
+    "xfeedapi": "dist/bin/xfeedapi.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "lint": "biome check . && tsc --noEmit",
+    "format": "biome check --write .",
+    "parity": "node scripts/check-parity.mjs",
+    "prepublishOnly": "npm run lint && npm run build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.15",
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.2"
+  }
+}
