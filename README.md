@@ -1,5 +1,13 @@
 # xfeedapi-mcp
 
+[![Glama MCP](https://glama.ai/mcp/servers/xfeedapi/xfeedapi-mcp/badge)](https://glama.ai/mcp/servers/xfeedapi/xfeedapi-mcp)
+[![npm version](https://img.shields.io/npm/v/xfeedapi-mcp.svg)](https://www.npmjs.com/package/xfeedapi-mcp)
+[![Context7](https://img.shields.io/badge/Context7-Indexed-0ea5e9)](https://context7.com/xfeedapi/xfeedapi-mcp)
+[![MCPVault](https://img.shields.io/badge/MCPVault-Verified-10b981)](https://mcpvault.io/servers/xfeedapi-mcp)
+[![DevHunt](https://img.shields.io/badge/DevHunt-Featured-f97316)](https://devhunt.org/tool/xfeedapi)
+[![CI](https://github.com/xfeedapi/xfeedapi-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/xfeedapi/xfeedapi-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 MCP server, CLI, and agent skills for [XFeedAPI](https://xfeedapi.com): read public X (Twitter) profiles, timelines, advanced search, tweets by ID, replies, followers, trends, and List timelines from Claude, Cursor, Windsurf, OpenClaw, Codex, or any MCP client.
 
 - **Stdio proxy** to the hosted XFeedAPI MCP server (`https://mcp.xfeedapi.com/mcp`). Tool names, schemas, and descriptions come straight from the hosted `tools/list`, so they never drift.
