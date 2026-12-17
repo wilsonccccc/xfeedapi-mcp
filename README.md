@@ -7,6 +7,8 @@
 [![DevHunt](https://img.shields.io/badge/DevHunt-Featured-f97316)](https://devhunt.org/tool/xfeedapi)
 [![CI](https://github.com/xfeedapi/xfeedapi-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/xfeedapi/xfeedapi-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xfeedapi-xfeedapi-mcp-13e22297/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xfeedapi-xfeedapi-mcp-13e22297)
+
 
 MCP server, CLI, and agent skills for [XFeedAPI](https://xfeedapi.com): read public X (Twitter) profiles, timelines, advanced search, tweets by ID, replies, followers, trends, and List timelines from Claude, Cursor, Windsurf, OpenClaw, Codex, or any MCP client.
 
